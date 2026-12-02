@@ -36,3 +36,7 @@ Una vez que un nivel es barrido, se invalida (`lastSwingHigh`/`lastSwingLow` se 
 - Convertir esta lógica en una **Strategy** con `EnterLong`/`EnterShort`, stop detrás del extremo del barrido y target en VWAP o banda opuesta.
 - Anclar el VWAP a un evento (apertura de rango, swing point) en vez de reiniciarlo por sesión (Anchored VWAP).
 - Agregar filtro de sesión horaria (ej. solo operar en RTH) y filtro de volumen mínimo en la vela del barrido.
+
+## Otros indicadores
+
+- **[Full Trade Checklist](FullTradeChecklist.md)** (`Indicators/FullTradeChecklist.cs`): checklist de 3 compuertas (sesgo k-NN Lorentziano → reacción en Breaker Block/PD array → plan Entry/SL/TP1/TP2) con filtros no-trade (noticias, sesión nocturna, FOMC).
